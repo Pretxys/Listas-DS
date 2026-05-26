@@ -1,0 +1,14 @@
+C:\Users\70358967406\Documents\Lists\eLists\bin\Debug\net8.0\eLists.exe
+C:\Users\70358967406\Documents\Lists\eLists\bin\Debug\net8.0\eLists.deps.json
+C:\Users\70358967406\Documents\Lists\eLists\bin\Debug\net8.0\eLists.runtimeconfig.json
+C:\Users\70358967406\Documents\Lists\eLists\bin\Debug\net8.0\eLists.dll
+C:\Users\70358967406\Documents\Lists\eLists\bin\Debug\net8.0\eLists.pdb
+C:\Users\70358967406\Documents\Lists\eLists\obj\Debug\net8.0\eLists.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\70358967406\Documents\Lists\eLists\obj\Debug\net8.0\eLists.AssemblyInfoInputs.cache
+C:\Users\70358967406\Documents\Lists\eLists\obj\Debug\net8.0\eLists.AssemblyInfo.cs
+C:\Users\70358967406\Documents\Lists\eLists\obj\Debug\net8.0\eLists.csproj.CoreCompileInputs.cache
+C:\Users\70358967406\Documents\Lists\eLists\obj\Debug\net8.0\eLists.dll
+C:\Users\70358967406\Documents\Lists\eLists\obj\Debug\net8.0\refint\eLists.dll
+C:\Users\70358967406\Documents\Lists\eLists\obj\Debug\net8.0\eLists.pdb
+C:\Users\70358967406\Documents\Lists\eLists\obj\Debug\net8.0\eLists.genruntimeconfig.cache
+C:\Users\70358967406\Documents\Lists\eLists\obj\Debug\net8.0\ref\eLists.dll
